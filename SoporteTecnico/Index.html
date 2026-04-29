@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuickFix Solutions.</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div id="app">
+
+    <!-- 🔹 SIDEBAR -->
+    <aside id="sidebar">
+        <div id="logo">
+            <h2>QuickFix Solutions.</h2>
+            <p>Soluciones rápidas y eficientes</p>
+        </div>
+
+        <button id="newChatBtn">+ Nuevo chat</button>
+
+        <div id="chat-list">
+            <div class="chat-item active">Chat 1</div>
+        </div>
+    </aside>
+
+    <!-- 🔹 CONTENEDOR PRINCIPAL -->
+    <main id="main">
+
+        <!-- HEADER -->
+        <header id="header">
+            <div>
+                <h1>Asistente Inteligente</h1>
+                <p id="status">Listo</p>
+            </div>
+        </header>
+
+        <!-- MENSAJES -->
+        <section id="chat-section">
+            <div id="messages"></div>
+        </section>
+
+        <!-- INPUT -->
+        <footer id="input-container">
+            <div id="input-box">
+                <input 
+                    type="text" 
+                    id="input" 
+                    placeholder="Pregúntame lo que sea..."
+                    autocomplete="off"
+                >
+
+                <button id="sendBtn">Enviar</button>
+            </div>
+        </footer>
+
+    </main>
+
+</div>
+
+<!-- 🔹 TEMPLATE MENSAJES (para JS) -->
+<template id="message-template">
+    <div class="message">
+        <div class="avatar"></div>
+        <div class="content"></div>
+    </div>
+</template>
+
+</body>
+</html>
